@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Results</title>
+</head>
+<body>
+    <!-- Show which keyword was used -->
+    <h2>Results for "{{ keyword }}"</h2>
+
+    <!-- Render job listing table -->
+    {{ tables[0]|safe }}
+
+    <!-- Link to go back to search again -->
+    <a href="/">Search again</a>
+</body>
+</html>
